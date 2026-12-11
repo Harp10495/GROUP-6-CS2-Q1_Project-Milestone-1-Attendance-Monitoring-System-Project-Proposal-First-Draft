@@ -1,0 +1,2 @@
+# GROUP-6-CS2-Q1_Project-Milestone-1-Attendance-Monitoring-System-Project-Proposal-First-Draft
+The ID-Based Attendance Monitoring System is a Python application that records students' daily attendance using their unique ID numbers. It automatically marks students as present, late, or absent, saves the records for future access, and generates attendance summaries to help teachers monitor attendance efficiently
